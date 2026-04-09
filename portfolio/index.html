@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashray Samal — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- ==================== NAV ==================== -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">AS<span class="acc">.</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-content">
+      <div class="hero-tag animate-up d1">
+        <span class="tag-dot"></span>
+        Available for work &mdash; Open to opportunities
+      </div>
+      <h1 class="hero-name animate-up d2">
+        Ashray<br />
+        <em class="hero-name-acc">Samal.</em>
+      </h1>
+      <p class="hero-sub animate-up d3">
+        Full-Stack Web Developer crafting fast, beautiful, and accessible digital experiences — from pixel-perfect UIs to scalable backend systems.
+      </p>
+      <div class="hero-cta animate-up d4">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <!-- Floating tech badges -->
+    <div class="hero-badges">
+      <span class="badge b1">React.js</span>
+      <span class="badge b2">Node.js</span>
+      <span class="badge b3">TypeScript</span>
+      <span class="badge b4">Next.js</span>
+      <span class="badge b5">MongoDB</span>
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ==================== MARQUEE ==================== -->
+  <div class="marquee-section">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section about-section" id="about">
+    <div class="section-inner">
+      <span class="section-eyebrow reveal">01 — About Me</span>
+      <h2 class="section-heading reveal">Turning ideas<br />into <em>reality</em></h2>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <p>Hey! I'm <strong>Ashray Samal</strong>, a passionate full-stack web developer based in India. I specialize in modern JavaScript ecosystems and crafting interfaces that are both functional and delightful to use.</p>
+          <p>My journey started with a curiosity for how things on the internet worked, and it evolved into a deep craft I'm fully committed to. I believe great software is built on <strong>empathy for the user</strong>, obsessive attention to detail, and a relentless drive to ship.</p>
+          <p>I thrive in collaborative, fast-moving teams and love translating complex problems into clean, elegant code. Whether it's a design system or a distributed API, I bring the same level of care to everything I build.</p>
+          <div class="about-links">
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+            <a href="#" class="btn btn-ghost">Download CV ↓</a>
+          </div>
+        </div>
+        <div class="about-right reveal">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number">3<span>+</span></div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">20<span>+</span></div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">10<span>+</span></div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">5<span>★</span></div>
+              <div class="stat-label">Average Rating</div>
+            </div>
+          </div>
+          <div class="about-quote">
+            <blockquote>"Code is poetry — every line matters."</blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section class="section skills-section" id="skills">
+    <div class="section-inner">
+      <span class="section-eyebrow reveal">02 — Skills</span>
+      <h2 class="section-heading reveal">My Toolkit</h2>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <div class="skill-group-header">
+            <span class="skill-icon">&#9670;</span>
+            <span class="skill-group-name">Frontend</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">JavaScript ES6+</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3 / SASS</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Redux / Zustand</span>
+            <span class="skill-tag">Framer Motion</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-header">
+            <span class="skill-icon">&#9670;</span>
+            <span class="skill-group-name">Backend</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">GraphQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Prisma ORM</span>
+            <span class="skill-tag">Socket.io</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-header">
+            <span class="skill-icon">&#9670;</span>
+            <span class="skill-group-name">Tools &amp; DevOps</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git &amp; GitHub</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Vite</span>
+            <span class="skill-tag">Webpack</span>
+            <span class="skill-tag">Vercel</span>
+            <span class="skill-tag">AWS (S3, EC2)</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-header">
+            <span class="skill-icon">&#9670;</span>
+            <span class="skill-group-name">Soft Skills</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Agile / Scrum</span>
+            <span class="skill-tag">Code Review</span>
+            <span class="skill-tag">Technical Writing</span>
+            <span class="skill-tag">Mentoring</span>
+            <span class="skill-tag">UI/UX Thinking</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill bars -->
+      <div class="skill-bars reveal">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>React / Next.js</span><span class="skill-bar-pct">92%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Node.js / Express</span><span class="skill-bar-pct">85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>TypeScript</span><span class="skill-bar-pct">80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Databases (SQL/NoSQL)</span><span class="skill-bar-pct">75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>UI / UX Design</span><span class="skill-bar-pct">70%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section class="section projects-section" id="projects">
+    <div class="section-inner">
+      <span class="section-eyebrow reveal">03 — Projects</span>
+      <h2 class="section-heading reveal">Selected Work</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card featured reveal">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-num">01</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">DevFlow Dashboard</h3>
+            <p class="project-desc">A real-time developer productivity dashboard with GitHub analytics, task tracking, sprint planning, and team insights powered by WebSockets.</p>
+            <div class="project-tags">
+              <span>React</span><span>D3.js</span><span>Node.js</span><span>WebSockets</span><span>MongoDB</span>
+            </div>
+            <div class="project-footer">
+              <a href="#" class="project-link">View Project →</a>
+              <a href="#" class="project-link project-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-num">02</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">ShopSphere</h3>
+            <p class="project-desc">Full-stack e-commerce platform with cart management, Stripe payments, product search, and an admin panel with analytics.</p>
+            <div class="project-tags">
+              <span>Next.js</span><span>Stripe</span><span>PostgreSQL</span><span>Prisma</span>
+            </div>
+            <div class="project-footer">
+              <a href="#" class="project-link">View Project →</a>
+              <a href="#" class="project-link project-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-num">03</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="project-title">NoteSync</h3>
+            <p class="project-desc">Collaborative note-taking app with real-time sync, rich-text editor, tagging system, and offline-first architecture using IndexedDB.</p>
+            <div class="project-tags">
+              <span>React</span><span>Firebase</span><span>Tiptap</span><span>IndexedDB</span>
+            </div>
+            <div class="project-footer">
+              <a href="#" class="project-link">View Project →</a>
+              <a href="#" class="project-link project-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-num">04</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="project-title">ChatPulse</h3>
+            <p class="project-desc">Real-time chat application with rooms, direct messaging, file sharing, read receipts, and user presence indicators.</p>
+            <div class="project-tags">
+              <span>React</span><span>Socket.io</span><span>Express</span><span>Redis</span>
+            </div>
+            <div class="project-footer">
+              <a href="#" class="project-link">View Project →</a>
+              <a href="#" class="project-link project-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="section contact-section" id="contact">
+    <div class="section-inner">
+      <span class="section-eyebrow reveal">04 — Contact</span>
+      <h2 class="contact-heading reveal">
+        Let's build<br /><em class="acc-text">something great.</em>
+      </h2>
+      <p class="contact-sub reveal">I'm currently open to freelance work and full-time roles. If you have a project or just want to say hi, my inbox is always open.</p>
+
+      <div class="contact-grid">
+        <div class="contact-links reveal">
+          <a href="mailto:ashray.samal@email.com" class="contact-item">
+            <span class="ci-icon">&#9993;</span>
+            <div>
+              <div class="ci-label">Email</div>
+              <div class="ci-val">ashray.samal@email.com</div>
+            </div>
+            <span class="ci-arrow">↗</span>
+          </a>
+          <a href="#" class="contact-item">
+            <span class="ci-icon">in</span>
+            <div>
+              <div class="ci-label">LinkedIn</div>
+              <div class="ci-val">linkedin.com/in/ashraysamal</div>
+            </div>
+            <span class="ci-arrow">↗</span>
+          </a>
+          <a href="#" class="contact-item">
+            <span class="ci-icon">&#9729;</span>
+            <div>
+              <div class="ci-label">GitHub</div>
+              <div class="ci-val">github.com/ashraysamal</div>
+            </div>
+            <span class="ci-arrow">↗</span>
+          </a>
+          <a href="#" class="contact-item">
+            <span class="ci-icon">&#64;</span>
+            <div>
+              <div class="ci-label">Twitter / X</div>
+              <div class="ci-val">@ashraysamal</div>
+            </div>
+            <span class="ci-arrow">↗</span>
+          </a>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            Send Message →
+          </button>
+          <div class="form-success" id="formSuccess">&#10003; Message sent! I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">AS<span class="acc">.</span></div>
+      <div class="footer-text">
+        <span class="live-dot"></span>
+        Designed &amp; Built by <strong>Ashray Samal</strong> &copy; 2026
+      </div>
+      <div class="footer-back">
+        <a href="#hero" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
